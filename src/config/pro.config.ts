@@ -3,7 +3,7 @@
 export const proPORT_CONFIG = 3000
 
 export const proMONGO_DB = {
-  dbName: process.env.MONGO_DB_NAME || 'app',
+  dbName: process.env.MONGO_DB_NAME || 'nest_core_template',
   host: process.env.MONGO_HOST || '127.0.0.1',
   port: +(process.env.MONGO_PORT || 27017),
   user: process.env.MONGO_USER || '',

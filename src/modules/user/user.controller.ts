@@ -53,7 +53,10 @@ export class UserController {
   @HttpCode(200)
   async login(@Body() dto: LoginDto, @IpLocation() ipLocation: IpRecord) {
     const user = await this.userservice.login(dto.username, dto.password)
-    const footstep = await this.userservice.recordFootstep(ipLocation.ip, user.id)
+    const footstep = await this.userservice.recordFootstep(
+      ipLocation.ip,
+      user.id,
+    )
     const { name, username, created, mail, id } = user
     const createdTime = new Date(created).toString()
     const avatar = user.avatar

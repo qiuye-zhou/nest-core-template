@@ -66,7 +66,10 @@ export class UserService {
   /**
    * 记录登陆的 (ip, 时间)
    */
-  async recordFootstep(ip: string, userId: string): Promise<Record<string, Date | string>> {
+  async recordFootstep(
+    ip: string,
+    userId: string,
+  ): Promise<Record<string, Date | string>> {
     const user = await this.userModel.findById(userId)
     if (!user) {
       throw new BadRequestException('用户不存在')
@@ -93,9 +96,7 @@ export class UserService {
 
     if (password !== undefined) {
       const { _id } = user
-      const currentUser = await this.userModel
-        .findById(_id)
-        .select('+password')
+      const currentUser = await this.userModel.findById(_id).select('+password')
       if (!currentUser) {
         throw new BadRequestException('用户不存在')
       }
