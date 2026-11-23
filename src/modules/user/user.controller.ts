@@ -11,7 +11,7 @@ import {
 import { UserService } from './user.service'
 import { AuthService } from '../auth/auth.service'
 import { LoginDto, RegisterDto, UserUpdateDto } from './user.dto'
-import { UserDocument } from './user.model'
+import type { UserDocument } from './user.model'
 import { HttpCache } from '~/common/decorator/cache.decorator'
 import { IpLocation, IpRecord } from '~/common/decorator/ip.decorator'
 import { Auth } from '~/common/decorator/auth.decorator'

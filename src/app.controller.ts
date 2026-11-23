@@ -1,4 +1,4 @@
-import * as dayjs from 'dayjs'
+import dayjs from 'dayjs'
 import { Controller, Get, OnModuleInit } from '@nestjs/common'
 
 import { HttpCache } from './common/decorator/cache.decorator'

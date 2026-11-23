@@ -1,13 +1,13 @@
 /**
  * dayjs 插件注册
  */
-import * as dayjs from 'dayjs'
+import dayjs from 'dayjs'
 
 import 'dayjs/locale/zh-cn'
 
-import * as duration from 'dayjs/plugin/duration'
-import * as localizedFormat from 'dayjs/plugin/localizedFormat'
-import * as relativeTime from 'dayjs/plugin/relativeTime'
+import duration from 'dayjs/plugin/duration'
+import localizedFormat from 'dayjs/plugin/localizedFormat'
+import relativeTime from 'dayjs/plugin/relativeTime'
 
 dayjs.locale('zh-cn')
 dayjs.extend(localizedFormat)

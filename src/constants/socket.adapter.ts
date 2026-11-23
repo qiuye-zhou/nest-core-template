@@ -1,7 +1,6 @@
 import { IoAdapter } from '@nestjs/platform-socket.io'
 import { createAdapter } from '@socket.io/redis-adapter'
 import IORedis from 'ioredis'
-import { Logger } from '@nestjs/common'
 
 import { REDIS } from '~/app.config'
 
@@ -10,7 +9,6 @@ export const RedisIoAdapterKey = 'app-core-socket'
 export class RedisIoAdapter extends IoAdapter {
   private pubClient: IORedis | null = null
   private subClient: IORedis | null = null
-  private readonly logger = new Logger(RedisIoAdapter.name)
 
   createIOServer(port: number, options?: any) {
     const server = super.createIOServer(port, options)
